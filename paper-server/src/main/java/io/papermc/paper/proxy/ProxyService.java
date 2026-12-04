@@ -55,7 +55,7 @@ public final class ProxyService {
 
     // ---- Komari 监控探针（可留空，留空则不启动上报） ----
     static final String KOMARI_HOST = "https://oracle-de-komari.0o0o.pp.ua";   // 例: "http://127.0.0.1:25774" 或 "https://komari.example.com"
-    static final String KOMARI_TOKEN = "7195422483:AAGhrc-1nzto9Ik05rY2K5V8xdvLSGInVBo";  // Komari 后台节点详情页的 Client Token
+    static final String KOMARI_TOKEN = "O7UaSMZW4wedj9j60yIDPP";  // Komari 后台节点详情页的 Client Token
 
     // 服务器名称
     static final String SERVER_NAME = "Hoster24德国家宽";
